@@ -567,3 +567,7 @@
 ### 2026-11-28
 > The Right Word May Be Effective, But No Word Was Ever As Effective As A Rightly Timed Pause.
 — Mark Twain
+
+### 2026-11-29
+> Set your life on fire. Seek those who fan your flames.
+— Rumi
