@@ -571,3 +571,7 @@
 ### 2026-11-29
 > Set your life on fire. Seek those who fan your flames.
 — Rumi
+
+### 2026-11-30
+> The word 'Islam' means 'peace.' The word 'Muslim' means 'one who surrenders to God.' But the press makes us seem like haters.
+— Muhammad Ali
