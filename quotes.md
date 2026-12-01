@@ -575,3 +575,7 @@
 ### 2026-11-30
 > The word 'Islam' means 'peace.' The word 'Muslim' means 'one who surrenders to God.' But the press makes us seem like haters.
 — Muhammad Ali
+
+### 2026-12-01
+> For great men, religion is a way of making friends; small people make religion a fighting tool.
+— Abdul Kalam
