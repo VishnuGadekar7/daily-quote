@@ -579,3 +579,7 @@
 ### 2026-12-01
 > For great men, religion is a way of making friends; small people make religion a fighting tool.
 — Abdul Kalam
+
+### 2026-12-03
+> Rest but never quit. Even the sun has a sinking spell each evening. But it always rises the next morning. At sunrise, every soul is born again.
+— Muhammad Ali
