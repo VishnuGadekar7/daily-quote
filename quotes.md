@@ -583,3 +583,7 @@
 ### 2026-12-03
 > Rest but never quit. Even the sun has a sinking spell each evening. But it always rises the next morning. At sunrise, every soul is born again.
 — Muhammad Ali
+
+### 2026-12-04
+> Avoidance of sin is lighter than the pain of remorse.
+— Umar ibn Al-Khattāb (R.A)
