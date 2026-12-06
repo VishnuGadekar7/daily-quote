@@ -591,3 +591,7 @@
 ### 2026-12-05
 > No One Has Ever Become Poor By Giving.
 — Anne Frank
+
+### 2026-12-06
+> Whatever purifies you is the right path, I will not try to define it.
+— Rumi
