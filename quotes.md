@@ -607,3 +607,7 @@
 ### 2026-12-09
 > Confidence and hard work is the best medicine to kill the disease called failure. It will make you successful person.
 — Abdul Kalam
+
+### 2026-12-10
+> The Only True Wisdom Is In Knowing You Know Nothing.
+— Socrates
