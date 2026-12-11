@@ -611,3 +611,7 @@
 ### 2026-12-10
 > The Only True Wisdom Is In Knowing You Know Nothing.
 — Socrates
+
+### 2026-12-11
+> Impossible is just a big word thrown around by small men who find it easier to live in the world they've been given than to explore the power they have to change it.
+— Muhammad Ali
