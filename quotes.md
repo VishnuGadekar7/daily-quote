@@ -615,3 +615,7 @@
 ### 2026-12-11
 > Impossible is just a big word thrown around by small men who find it easier to live in the world they've been given than to explore the power they have to change it.
 — Muhammad Ali
+
+### 2026-12-12
+> I'Ve Learned That Making A 'Living' Is Not The Same Thing As 'Making A Life'.
+— Maya Angelou
