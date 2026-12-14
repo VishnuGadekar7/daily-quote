@@ -623,3 +623,7 @@
 ### 2026-12-13
 > A Good Head And A Good Heart Are Always A Formidable Combination.
 — Nelson Mandela
+
+### 2026-12-14
+> Means We Use Must Be As Pure As The Ends We Seek.
+— Martin Luther King, Jr.
