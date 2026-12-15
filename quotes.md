@@ -627,3 +627,7 @@
 ### 2026-12-14
 > Means We Use Must Be As Pure As The Ends We Seek.
 — Martin Luther King, Jr.
+
+### 2026-12-15
+> The Way You See People Is The Way You Treat Them.
+— Zig Ziglar
