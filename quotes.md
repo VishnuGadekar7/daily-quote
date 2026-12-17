@@ -635,3 +635,7 @@
 ### 2026-12-16
 > If I could meet anybody? The prophet Muhammad.
 — Muhammad Ali
+
+### 2026-12-17
+> It Does Not Do To Dwell On Dreams And Forget To Live.
+— J. K. Rowling
