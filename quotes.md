@@ -647,3 +647,7 @@
 ### 2026-12-19
 > Float like a butterfly, sting like a bee.
 — Muhammad Ali
+
+### 2026-12-20
+> If your ruler is just, then praise God; but if he is unjust, pray to God to rid you of him.
+— Umar ibn Al-Khattāb (R.A)
