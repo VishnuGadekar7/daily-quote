@@ -651,3 +651,7 @@
 ### 2026-12-20
 > If your ruler is just, then praise God; but if he is unjust, pray to God to rid you of him.
 — Umar ibn Al-Khattāb (R.A)
+
+### 2026-12-21
+> The bird is powered by its own life and by its motivation.
+— Abdul Kalam
