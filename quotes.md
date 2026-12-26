@@ -671,3 +671,7 @@
 ### 2026-12-25
 > The Undiscovered Country From Whose Bourn No Traveler Returns.
 — William Shakespeare
+
+### 2026-12-26
+> Come, come, whoever you are. Wanderer, worshiper, lover of leaving. It doesn't matter. Ours is not a caravan of despair. come, even if you have broken your vows a thousand times. Come, yet again, come, come.
+— Rumi
