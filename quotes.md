@@ -675,3 +675,7 @@
 ### 2026-12-26
 > Come, come, whoever you are. Wanderer, worshiper, lover of leaving. It doesn't matter. Ours is not a caravan of despair. come, even if you have broken your vows a thousand times. Come, yet again, come, come.
 — Rumi
+
+### 2026-12-27
+> It Is Normal To Give Away A Little Of One'S Life In Order Not To Lose It All.
+— Albert Camus
