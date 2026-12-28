@@ -679,3 +679,7 @@
 ### 2026-12-27
 > It Is Normal To Give Away A Little Of One'S Life In Order Not To Lose It All.
 — Albert Camus
+
+### 2026-12-28
+> If We Cannot Now End Our Differences, At Least We Can Help Make The World Safe For Diversity.
+— John F. Kennedy
