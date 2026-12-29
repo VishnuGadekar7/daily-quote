@@ -683,3 +683,7 @@
 ### 2026-12-28
 > If We Cannot Now End Our Differences, At Least We Can Help Make The World Safe For Diversity.
 — John F. Kennedy
+
+### 2026-12-29
+> It is bad for a young man to sin; but it is worse for an old man to sin.
+— Abu Bakr (R.A)
