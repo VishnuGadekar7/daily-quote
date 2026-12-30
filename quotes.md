@@ -687,3 +687,7 @@
 ### 2026-12-29
 > It is bad for a young man to sin; but it is worse for an old man to sin.
 — Abu Bakr (R.A)
+
+### 2026-12-30
+> The wiser a man is, the less talkative will he be.
+— Ali ibn Abi Talib (R.A)
