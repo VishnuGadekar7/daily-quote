@@ -691,3 +691,7 @@
 ### 2026-12-30
 > The wiser a man is, the less talkative will he be.
 — Ali ibn Abi Talib (R.A)
+
+### 2026-12-31
+> Acquire knowledge before you become leaders and pride prevents you from learning and you live in ignorance.
+— Umar ibn Al-Khattāb (R.A)
